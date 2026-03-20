@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shrija Chalke Portfolio</title>
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <style>
+        /* BODY + BACKGROUND */
+        body {
+            background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+                        url('photo.jpeg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            color: #dcdcdc; /* default text color for general content */
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            margin-top: 100px;
+        }
+
+        h1 {
+            font-size: 40px;
+            background: linear-gradient(to right, #00bfff, #8a2be2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin: 10px 0;
+        }
+
+        .name {
+            font-size: 50px;
+        }
+
+        h2 {
+            color: #9370db; /* subtitle blue-purple */
+            margin-bottom: 40px;
+        }
+
+        /* CARDS */
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            margin: 30px auto;
+            padding: 25px;
+            width: 80%;
+            max-width: 600px;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            box-shadow: 0 0 20px rgba(0,0,0,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 30px rgba(0,191,255,0.5); /* blue shadow */
+        }
+
+        /* SECTION HEADERS */
+        h3 {
+            color: #00bfff; /* blue headers */
+            margin-bottom: 15px;
+        }
+
+        /* PARAGRAPHS & LIST CONTENT */
+        p {
+            color: #add8e6; /* light blue for About Me paragraph */
+        }
+
+        li {
+            margin: 10px 0;
+            color: #c0c0c0; /* soft grey for list items */
+        }
+
+        ul {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        /* LINKS + ICONS */
+        a {
+            color: #8a2be2; /* purple-blue for links */
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+
+        a:hover {
+            color: #00bfff; /* bright blue on hover */
+            text-shadow: 0 0 8px #00bfff;
+        }
+
+        i {
+            margin-right: 10px;
+            font-size: 20px;
+            vertical-align: middle;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            .card {
+                width: 90%;
+            }
+            .name {
+                font-size: 40px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HERO SECTION -->
+    <div class="hero">
+        <h1>Hi, I'm</h1>
+        <h1 class="name">SHRIJA CHALKE</h1>
+        <h2>Cybersecurity Enthusiast</h2>
+    </div>
+
+    <!-- ABOUT ME -->
+    <div class="card">
+        <h3>About Me</h3>
+        <p>
+            I am a passionate Cybersecurity Enthusiast with interest in Ethical Hacking 
+            and Digital Forensics. I love exploring how systems work and finding ways 
+            to make them more secure.
+        </p>
+    </div>
+
+    <!-- SKILLS -->
+    <div class="card">
+        <h3>Skills</h3>
+        <ul>
+            <li><a href="skills.html">Ethical Hacking</a></li>
+            <li><a href="skills.html">Digital Forensics</a></li>
+        </ul>
+    </div>
+
+    <!-- PROJECTS -->
+    <div class="card">
+        <h3>Projects</h3>
+        <ul>
+            <li>
+                <a href="https://github.com/Shrija0803/VulnScan-Lite" target="_blank">
+                    <strong>VulnScan Lite</strong> – Vulnerability scanning tool
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/Shrija0803/Loglens" target="_blank">
+                    <strong>LogLens</strong> – Log parsing & threat detection
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/Shrija0803/YBI-internship" target="_blank">
+                    <strong>IceCream Revenue Prediction</strong> – Data analysis & prediction model
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/Shrija0803/YBI-internship" target="_blank">
+                    <strong>Admission Chance Prediction</strong> – ML model predicting college admission chances
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/Shrija0803/Digital-Mindwit" target="_blank">
+                    <strong>Digital Mind</strong> – Mental wellness companion app
+                </a>
+            </li>
+        </ul>
+    </div>
+
+    <!-- CONTACT -->
+    <div class="card">
+        <h3>Contact</h3>
+        <ul>
+            <li>
+                <a href="https://github.com/Shrija0803" target="_blank">
+                    <i class="fab fa-github"></i> GitHub
+                </a>
+            </li>
+            <li>
+                <a href="https://linkedin.com/in/shrijachalke0803" target="_blank">
+                    <i class="fab fa-linkedin"></i> LinkedIn
+                </a>
+            </li>
+            <li>
+                <a href="mailto:your-shrijachalke@gmail.com">
+                    <i class="fas fa-envelope"></i> Email
+                </a>
+            </li>
+        </ul>
+    </div>
+</body>
+</html>
